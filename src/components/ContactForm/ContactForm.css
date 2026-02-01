@@ -1,0 +1,22 @@
+.contact-form-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+.contact-form-card h2 { margin: 0 0 12px 0; font-size: 18px; }
+.contact-form label { display: block; margin-bottom: 10px; font-size: 14px; }
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+.contact-form textarea { min-height: 80px; resize: vertical; }
+.error { color: #c0392b; font-size: 12px; margin-top: 6px; }
+.form-buttons { display:flex; gap:8px; margin-top:12px; }
+.btn { padding: 8px 12px; border-radius:6px; border:1px solid #ccc; cursor:pointer; background:#fafafa; }
+.btn.primary { background:#0000ff; color:white; border-color:#2200ff; }

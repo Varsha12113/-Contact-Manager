@@ -1,0 +1,3 @@
+.sort-controls { display:flex; gap:8px; align-items:center; }
+.sort-controls select { padding:6px; border-radius:6px; border:1px solid #ddd; }
+.sort-controls button { padding:6px 8px; border-radius:6px; border:1px solid #ddd; background:#fafafa; cursor:pointer; }

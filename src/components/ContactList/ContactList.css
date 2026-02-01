@@ -1,0 +1,6 @@
+.contact-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+.no-contacts { padding: 12px; color: #666; }

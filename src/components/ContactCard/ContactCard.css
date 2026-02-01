@@ -1,0 +1,20 @@
+.contact-card {
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.contact-card.fav { border-color: #f39c12; box-shadow: 0 3px 8px rgba(243,156,18,0.08); }
+.card-top { display:flex; justify-content:space-between; align-items:center; }
+.name { margin:0; font-size:16px; }
+.star { background:transparent; border:none; font-size:20px; cursor:pointer; }
+.card-body .line { font-size:14px; margin:6px 0; color:#333; }
+.notes { display:flex; gap:8px; align-items:center; font-size:14px; }
+.notes-text { max-width:100%; display:inline-block; }
+.more { margin-left:auto; background:transparent; border:none; color:#007bff; cursor:pointer; }
+.card-actions { display:flex; gap:8px; margin-top:6px; }
+.btn { padding:6px 10px; border-radius:6px; border:1px solid #ccc; background:#fafafa; cursor:pointer; }
+.btn.danger { border-color:#e74c3c; background:#ffecec; color:#e74c3c; }
